@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 290" width="1120" height="290" role="img" aria-label="book2md Supported Source Formats">
+  <defs>
+    <linearGradient id="st-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { fill: #f8fafc; font-size: 19px; font-weight: 700; letter-spacing: -0.02em; }
+      .sub { fill: #94a3b8; font-size: 12px; }
+      .ct { fill: #f8fafc; font-size: 16px; font-weight: 700; }
+      .cb { fill: #94a3b8; font-size: 11.8px; }
+      .cite-a { fill: #fde68a; font-size: 11.8px; }
+      .cite-b { fill: #bae6fd; font-size: 11.8px; }
+      .cite-g { fill: #a7f3d0; font-size: 11.8px; }
+      .cite-v { fill: #ddd6fe; font-size: 11.8px; }
+      .pill-a { fill: #fbbf24; font-size: 10.5px; font-weight: 700; }
+      .pill-b { fill: #7dd3fc; font-size: 10.5px; font-weight: 700; }
+      .pill-g { fill: #6ee7b7; font-size: 10.5px; font-weight: 700; }
+      .pill-v { fill: #c4b5fd; font-size: 10.5px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="290" rx="20" fill="url(#st-bg)"/>
+  <rect x="1" y="1" width="1118" height="288" rx="19" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="52" y="45" class="f title">Four Purpose-Built Markdown Templates</text>
+  <text x="52" y="66" class="f sub">Every template enforces YAML frontmatter, verbatim Source Extract, Takeaways, Figures/Tables, and Gaps &amp; Illegible Regions</text>
+
+  <!-- Card 1: Books -->
+  <rect x="52" y="92" width="240" height="162" rx="14" fill="#171922" stroke="#f59e0b" stroke-width="1.2"/>
+  <rect x="70" y="110" width="98" height="22" rx="11" fill="#2a2113" stroke="#f59e0b" stroke-width="0.9"/>
+  <text x="119" y="125" text-anchor="middle" class="m pill-a">books/*.md</text>
+  <text x="70" y="159" class="f ct">Books &amp; Chapters</text>
+  <text x="70" y="182" class="f cb">Page-ordered capture with</text>
+  <text x="70" y="199" class="f cb">footnotes, ISBN (if visible),</text>
+  <text x="70" y="216" class="f cb">&amp; multi-batch appending</text>
+  <text x="70" y="238" class="m cite-a">Cite: [id, p. 12]</text>
+
+  <!-- Card 2: Articles -->
+  <rect x="310" y="92" width="240" height="162" rx="14" fill="#131c26" stroke="#38bdf8" stroke-width="1.2"/>
+  <rect x="328" y="110" width="114" height="22" rx="11" fill="#0f2536" stroke="#38bdf8" stroke-width="0.9"/>
+  <text x="385" y="125" text-anchor="middle" class="m pill-b">articles/*.md</text>
+  <text x="328" y="159" class="f ct">Articles &amp; Essays</text>
+  <text x="328" y="182" class="f cb">Headline, byline, publication,</text>
+  <text x="328" y="199" class="f cb">pull-quotes, printed URLs,</text>
+  <text x="328" y="216" class="f cb">&amp; paywall-crop warnings</text>
+  <text x="328" y="238" class="m cite-b">Cite: [id, §1]</text>
+
+  <!-- Card 3: Studies -->
+  <rect x="568" y="92" width="240" height="162" rx="14" fill="#0f221f" stroke="#10b981" stroke-width="1.2"/>
+  <rect x="586" y="110" width="114" height="22" rx="11" fill="#0d2b24" stroke="#10b981" stroke-width="0.9"/>
+  <text x="643" y="125" text-anchor="middle" class="m pill-g">studies/*.md</text>
+  <text x="586" y="159" class="f ct">Research Studies</text>
+  <text x="586" y="182" class="f cb">Exact n, %, p-values, CIs,</text>
+  <text x="586" y="199" class="f cb">tables, LaTeX equations,</text>
+  <text x="586" y="216" class="f cb">&amp; causal hedges intact</text>
+  <text x="586" y="238" class="m cite-g">Cite: [id, Table 1]</text>
+
+  <!-- Card 4: Documentaries -->
+  <rect x="826" y="92" width="242" height="162" rx="14" fill="#181726" stroke="#a78bfa" stroke-width="1.2"/>
+  <rect x="844" y="110" width="144" height="22" rx="11" fill="#211d38" stroke="#a78bfa" stroke-width="0.9"/>
+  <text x="916" y="125" text-anchor="middle" class="m pill-v">documentaries/*.md</text>
+  <text x="844" y="159" class="f ct">Documentaries</text>
+  <text x="844" y="182" class="f cb">Subtitles, title cards,</text>
+  <text x="844" y="199" class="f cb">lower-third speakers, &amp;</text>
+  <text x="844" y="216" class="f cb">narrator attribution</text>
+  <text x="844" y="238" class="m cite-v">Cite: [id, 00:09:22]</text>
+</svg>

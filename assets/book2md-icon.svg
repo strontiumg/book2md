@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="book2md emblem">
+  <defs>
+    <radialGradient id="b2m-bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#132338"/>
+      <stop offset="65%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#060911"/>
+    </radialGradient>
+    <linearGradient id="b2m-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="48%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="b2m-page-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#d9cbb0"/>
+    </linearGradient>
+    <linearGradient id="b2m-page-r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#0f2924"/>
+    </linearGradient>
+    <linearGradient id="b2m-beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#34d399" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#f59e0b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="b2m-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#b2m-bg)"/>
+  <rect x="6" y="6" width="500" height="500" rx="106" fill="none" stroke="url(#b2m-edge)" stroke-opacity="0.42" stroke-width="3"/>
+  <rect x="26" y="26" width="460" height="460" rx="88" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="256" cy="264" r="148" fill="url(#b2m-glow)"/>
+
+  <!-- Subtle outer precision frame corners -->
+  <path d="M98 148 L98 118 L128 118" fill="none" stroke="#f59e0b" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M384 118 L414 118 L414 148" fill="none" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M98 364 L98 394 L128 394" fill="none" stroke="#10b981" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M384 394 L414 394 L414 364" fill="none" stroke="#10b981" stroke-opacity="0.6" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Left page: warm physical book leaf -->
+  <path d="M250 156 C214 134 152 134 116 150 L116 344 C156 328 214 330 250 356 Z" fill="url(#b2m-page-l)" fill-opacity="0.95"/>
+  <path d="M138 190 L226 196 M138 220 L226 226 M138 250 L212 254 M138 280 L222 286 M138 308 L196 311" stroke="#475569" stroke-opacity="0.55" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Right page: structured Markdown card -->
+  <path d="M262 156 C298 134 360 134 396 150 L396 344 C356 328 298 330 262 356 Z" fill="#0d1b24" stroke="#34d399" stroke-opacity="0.88" stroke-width="3.5"/>
+  <!-- Crisp Markdown hash '#' + structured bars on right page -->
+  <path d="M292 184 L286 218 M306 184 L300 218 M280 195 L312 195 M278 208 L310 208" stroke="#34d399" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="322" y1="201" x2="368" y2="199" stroke="#e2e8f0" stroke-width="6" stroke-linecap="round"/>
+  <line x1="284" y1="242" x2="372" y2="239" stroke="#22d3ee" stroke-opacity="0.8" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="284" y1="268" x2="352" y2="266" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/>
+  <line x1="284" y1="294" x2="364" y2="292" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="290" cy="316" r="5" fill="#f59e0b"/>
+  <line x1="305" y1="316" x2="344" y2="314" stroke="#f59e0b" stroke-opacity="0.9" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Center optical scan spine -->
+  <rect x="253" y="96" width="6" height="320" rx="3" fill="url(#b2m-beam)"/>
+  <circle cx="256" cy="256" r="10" fill="#ecfdf5" stroke="#10b981" stroke-width="3"/>
+
+  <!-- Bottom spine pedestal -->
+  <path d="M108 352 C158 336 214 342 256 368 C298 342 354 336 404 352" fill="none" stroke="url(#b2m-edge)" stroke-width="5" stroke-linecap="round"/>
+</svg>

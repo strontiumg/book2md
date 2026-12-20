@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify (${{ matrix.os }}, Python ${{ matrix.python-version }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run Python stdlib unit & integration tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Validate shell installer syntax
+        run: bash -n install.sh
+      - name: Validate sample library against strict checks
+        run: |
+          TMP_LIB="$(mktemp -d)"
+          trap 'rm -rf "$TMP_LIB"' EXIT
+          python3 scripts/book2md.py --dir "$TMP_LIB" init
+          cp examples/sample-study.md "$TMP_LIB/studies/sleep-recall-example.md"
+          python3 scripts/book2md.py --dir "$TMP_LIB" index
+          python3 scripts/book2md.py --dir "$TMP_LIB" check --strict
+          python3 scripts/book2md.py --dir "$TMP_LIB" route "slow-wave sleep recall" --json
+      - name: Smoke-test installer in isolated target
+        run: |
+          TMP_DIR="$(mktemp -d)"
+          trap 'rm -rf "$TMP_DIR"' EXIT
+          ./install.sh --target "$TMP_DIR/book2md"
+          test -f "$TMP_DIR/book2md/SKILL.md"
+          test -x "$TMP_DIR/book2md/scripts/book2md.py"
+          ./install.sh --uninstall --force --target "$TMP_DIR/book2md"
+      - name: Validate SVG assets are well-formed XML
+        run: |
+          python3 -c '
+          import pathlib, xml.etree.ElementTree as ET
+          for svg in sorted(pathlib.Path("assets").glob("*.svg")):
+              ET.parse(svg)
+              print("OK:", svg)
+          '

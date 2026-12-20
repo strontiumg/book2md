@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 420" width="1120" height="420" role="img" aria-label="book2md Two-Mode Pipeline">
+  <defs>
+    <linearGradient id="wf-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="wfa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .m { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { fill: #f8fafc; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
+      .sub { fill: #94a3b8; font-size: 12px; }
+      .lane-a { fill: #fbbf24; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; }
+      .lane-b { fill: #34d399; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; }
+      .step-n { fill: #94a3b8; font-size: 10.5px; font-weight: 700; }
+      .step-t { fill: #f8fafc; font-size: 13.5px; font-weight: 650; }
+      .step-b { fill: #94a3b8; font-size: 11.2px; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="420" rx="20" fill="url(#wf-bg)"/>
+  <rect x="1" y="1" width="1118" height="418" rx="19" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="52" y="46" class="f title">Two-Mode Execution Pipeline</text>
+  <text x="52" y="67" class="f sub">Deterministic steps keep ingestion lossless and future retrieval strictly citation-anchored</text>
+
+  <!-- LANE 1: MODE 1 INGEST -->
+  <text x="52" y="106" class="m lane-a">MODE 1 · INGEST  (PHOTOS / SCREENSHOTS -&gt; GROUNDED MARKDOWN)</text>
+
+  <!-- 6 step cards (width 156, gap 16 -> 6*156 + 5*16 = 1016, start x=52) -->
+  <rect x="52" y="120" width="156" height="92" rx="11" fill="#171d29" stroke="#b45309" stroke-width="1.2"/>
+  <text x="66" y="142" class="m step-n">01 · INIT</text>
+  <text x="66" y="164" class="f step-t">Resolve Library</text>
+  <text x="66" y="184" class="f step-b">BOOK2MD_HOME or</text>
+  <text x="66" y="199" class="m step-b">./knowledge/</text>
+  <line x1="208" y1="166" x2="222" y2="166" stroke="#64748b" stroke-width="1.6" marker-end="url(#wfa)"/>
+
+  <rect x="224" y="120" width="156" height="92" rx="11" fill="#171d29" stroke="#b45309" stroke-width="1.2"/>
+  <text x="238" y="142" class="m step-n">02 · INSPECT</text>
+  <text x="238" y="164" class="f step-t">Read Every Image</text>
+  <text x="238" y="184" class="f step-b">Check order, crops,</text>
+  <text x="238" y="199" class="f step-b">glare &amp; page jumps</text>
+  <line x1="380" y1="166" x2="394" y2="166" stroke="#64748b" stroke-width="1.6" marker-end="url(#wfa)"/>
+
+  <rect x="396" y="120" width="156" height="92" rx="11" fill="#171d29" stroke="#b45309" stroke-width="1.2"/>
+  <text x="410" y="142" class="m step-n">03 · DEDUPE</text>
+  <text x="410" y="164" class="f step-t">Match Existing</text>
+  <text x="410" y="184" class="f step-b">Append new pages</text>
+  <text x="410" y="199" class="f step-b">to same source file</text>
+  <line x1="552" y1="166" x2="566" y2="166" stroke="#64748b" stroke-width="1.6" marker-end="url(#wfa)"/>
+
+  <rect x="568" y="120" width="156" height="92" rx="11" fill="#112420" stroke="#10b981" stroke-width="1.3"/>
+  <text x="582" y="142" class="m step-n">04 · TRANSCRIBE</text>
+  <text x="582" y="164" class="f step-t">Write Grounded .md</text>
+  <text x="582" y="184" class="f step-b">Extract vs Claims</text>
+  <text x="582" y="199" class="m step-b">[illegible: ...]</text>
+  <line x1="724" y1="166" x2="738" y2="166" stroke="#64748b" stroke-width="1.6" marker-end="url(#wfa)"/>
+
+  <rect x="740" y="120" width="156" height="92" rx="11" fill="#112420" stroke="#10b981" stroke-width="1.3"/>
+  <text x="754" y="142" class="m step-n">05 · GATE</text>
+  <text x="754" y="164" class="f step-t">Index &amp; Validate</text>
+  <text x="754" y="184" class="m step-b">book2md.py index</text>
+  <text x="754" y="199" class="m step-b">book2md.py check</text>
+  <line x1="896" y1="166" x2="910" y2="166" stroke="#64748b" stroke-width="1.6" marker-end="url(#wfa)"/>
+
+  <rect x="912" y="120" width="156" height="92" rx="11" fill="#172033" stroke="#475569" stroke-width="1.2"/>
+  <text x="926" y="142" class="m step-n">06 · REPORT</text>
+  <text x="926" y="164" class="f step-t">Handoff &amp; Warn</text>
+  <text x="926" y="184" class="f step-b">Flag illegible count</text>
+  <text x="926" y="199" class="f step-b">&amp; git privacy risk</text>
+
+  <!-- Divider -->
+  <line x1="52" y1="244" x2="1068" y2="244" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="6 5"/>
+
+  <!-- LANE 2: MODE 2 ROUTE & ANSWER -->
+  <text x="52" y="276" class="m lane-b">MODE 2 · ROUTE &amp; ANSWER  (LATER QUESTION -&gt; CITED RESPONSE OR NO_MATCH)</text>
+
+  <!-- 4 step cards (width 240, gap 18.6 -> 4*240 + 3*18.6 = 1016) -->
+  <rect x="52" y="290" width="240" height="92" rx="11" fill="#112420" stroke="#10b981" stroke-width="1.2"/>
+  <text x="68" y="313" class="m step-n">01 · ROUTE</text>
+  <text x="68" y="335" class="f step-t">Query INDEX &amp; Files</text>
+  <text x="68" y="355" class="m step-b">route "&lt;question&gt;" --top 5</text>
+  <text x="68" y="370" class="f step-b">Title &gt; tags &gt; authors &gt; body</text>
+  <line x1="292" y1="336" x2="309" y2="336" stroke="#64748b" stroke-width="1.6" marker-end="url(#wfa)"/>
+
+  <rect x="311" y="290" width="240" height="92" rx="11" fill="#112420" stroke="#10b981" stroke-width="1.2"/>
+  <text x="327" y="313" class="m step-n">02 · SCOPE</text>
+  <text x="327" y="335" class="f step-t">Load Matched Only</text>
+  <text x="327" y="355" class="f step-b">Read target headings &amp; lines</text>
+  <text x="327" y="370" class="f step-b">instead of flooding context</text>
+  <line x1="551" y1="336" x2="568" y2="336" stroke="#64748b" stroke-width="1.6" marker-end="url(#wfa)"/>
+
+  <rect x="570" y="290" width="240" height="92" rx="11" fill="#0e2636" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="586" y="313" class="m step-n">03 · CITE</text>
+  <text x="586" y="335" class="f step-t">Provenance Tags</text>
+  <text x="586" y="355" class="m step-b">[id, p. N] · [id, HH:MM:SS]</text>
+  <text x="586" y="370" class="f step-b">Flag partial &amp; illegible spans</text>
+  <line x1="810" y1="336" x2="827" y2="336" stroke="#64748b" stroke-width="1.6" marker-end="url(#wfa)"/>
+
+  <rect x="829" y="290" width="239" height="92" rx="11" fill="#1f1720" stroke="#fb7185" stroke-width="1.2"/>
+  <text x="845" y="313" class="m step-n">04 · ABSTAIN</text>
+  <text x="845" y="335" class="f step-t">Guard Missing Facts</text>
+  <text x="845" y="355" class="m step-b">NO_MATCH -&gt; say not found</text>
+  <text x="845" y="370" class="f step-b">Label any general knowledge</text>
+</svg>
